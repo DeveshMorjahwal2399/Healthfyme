@@ -1,2 +1,2 @@
 # Healthfyme
-Generative health advisor
+This is a Generative health case
